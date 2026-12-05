@@ -1,10 +1,13 @@
 # Portfolio
-Hi. I am Lakshita Sweta D/O Kathiresan!
-I am a Year 2 student with hands - on experience in UI/UX, software Developer, Full stack developer, web designing, game development and Programming.
-My Primary interest is in UI/UX.
+Hi. I am Lakshita!
 
+I am a Year 3 student with hands - on experience in UI/UX, software Developer, Full stack developer, web designing, game development and Programming.
 
-Academic projects is a collection of my coursework and projects from Nanyang Technological University (NTU).
+My main areas of interest are UI/UX design, particularly for mobile and web applications, as well as software and full-stack development. I enjoy designing user-friendly digital experiences, building functional applications, and exploring how technology can be used to solve real-world problems.
+
+This portfolio serves as a collection of my academic and personal projects, showcasing the skills, knowledge, and experience I have gained throughout my learning journey.
+
+Academic Projects – A collection of my university coursework, assignments, and projects that demonstrate my technical skills, creativity, and practical application of concepts.
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # PROJECTS  
 # Academic Projects
@@ -16,9 +19,16 @@ ________________________________________________________________________________
 # Year 2
 * Sc2006 - [SpendWise](https://github.com/Lakshita200/SpendWise)
 * Sc2008 - [SC2008 Repository](https://github.com/Lakshita200/Sc2008)
-
-
-
+# Year 3
+* Sc2006 - [Kidscarematch SG]()
+* SC4061 - [Computer Vision]()
+_______________________________________________________________________________________________________________________________________________________________________________________________________________________________
+# Others (programming, software engineering, Database SQL & business projects)
+Other projects that include coding, software design, networks, security, and entrepreneurship/business modules
+| Project | Category | Objective | Tools | Project Origin |
+| --- | --- | --- |
+| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
+| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Core Skills
 
