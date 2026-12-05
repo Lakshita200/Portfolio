@@ -29,7 +29,7 @@ Other projects that include coding, software design, networks, security, and ent
 
 | Project | Category | Objective | Tools | Project Origin |
 | --- | --- | --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 | Row 1, Col 4 | Row 1, Col 5 |
+| (https://github.com/Lakshita200/SpendWise) | Software Engineering | To develop a personalised expense management application that helps users track their spending, analyse expenditure patterns, and understand how inflation affects their daily expenses, enabling them to make informed financial decisions and improve their budgeting habits. | React, Python, Git, HTML, CSS, JavaScipt, FastAPI | Academic |
 | Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 | Row 2, Col 5 |
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
