@@ -34,7 +34,13 @@ Other projects that include coding, software design, networks, security, and ent
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Core Skills
-
+| Category | Skills & Tools |
+| --- | --- |
+| Programming & Data Analysis | Python (pandas, NumPy, matplotlib, seaborn, plotly), React, Nodejs, SQL, C, C++, Java, HTML, CSS |
+| UX / Product Design | Wireframing, Prototyping, User Research, Usability Testing, Interaction Design, Journey Mapping, Information Architecture, Sitemap, Product Roadmapping |
+| Design & Prototyping Tools | Figma, Canva, PowerPoint (hi-fi simulations), Miro |
+| Software & Automation Tools | MySQL,  Firebase, React, SharePoint, Postman, VS Code, Jupyter Notebook, Git/GitHub/Gitlab |
+|Languages | English(Fluent/Native), Tamil( Mother Tongue Language )|
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Certificates
