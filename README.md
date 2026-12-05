@@ -28,9 +28,10 @@ ________________________________________________________________________________
 Other projects that include coding, software design, networks, security, and entrepreneurship/business modules
 
 | Project | Category | Objective | Tools | Project Origin |
-| --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 
+| --- | --- | --- | --- | --- |
+| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 | Row 1, Col 4 | Row 1, Col 5 |
+| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 | Row 2, Col 5 |
+
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Core Skills
 
