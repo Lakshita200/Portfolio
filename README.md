@@ -50,5 +50,5 @@ ________________________________________________________________________________
 # Contact
 
   # LinkedIn  - https://www.linkedin.com/in/lakshita-sweta-k/
-  # GitHub - https://github.com/Lakshita200
-  # Email - swetaalakshita@gmail.com
+  # GitHub - https://github.com/Lakshita200/Portfolio
+  # Email - swetalakshita@gmail.com
