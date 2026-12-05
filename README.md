@@ -20,7 +20,7 @@ ________________________________________________________________________________
 * Sc2006 - [SpendWise](https://github.com/Lakshita200/SpendWise)
 * Sc2008 - [SC2008 Repository](https://github.com/Lakshita200/Sc2008)
 # Year 3
-* Sc2006 - [Kidscarematch SG]()
+* Sc2006 - [Kidscarematch SG](https://github.com/Lakshita200/KidscarematchSG)
 * SC4061 - [Computer Vision]()
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Others (programming, software engineering, Database SQL & business projects)
@@ -30,7 +30,7 @@ Other projects that include coding, software design, networks, security, and ent
 | Project | Category | Objective | Tools | Project Origin |
 | --- | --- | --- | --- | --- |
 | (https://github.com/Lakshita200/SpendWise) | Software Engineering | To develop a personalised expense management application that helps users track their spending, analyse expenditure patterns, and understand how inflation affects their daily expenses, enabling them to make informed financial decisions and improve their budgeting habits. | React, Python, Git, HTML, CSS, JavaScipt, FastAPI | Academic |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 | Row 2, Col 4 | Row 2, Col 5 |
+| [KidCareMatch SG](https://github.com/Lakshita200/KidscarematchSG) | Software Engineering | To provide a reliable and user-friendly platform that connects parents in Singapore with suitable and trusted childcare providers, making childcare searching and matching easier, faster, and more convenient. | React.js, Vite, PythonFastAPI, MySQL, Firebase, OneMap API, Singapore ECDA open datasets, CSS and Lucide React | Academic |
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Core Skills
