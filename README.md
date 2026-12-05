@@ -24,7 +24,9 @@ ________________________________________________________________________________
 * SC4061 - [Computer Vision]()
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
 # Others (programming, software engineering, Database SQL & business projects)
+
 Other projects that include coding, software design, networks, security, and entrepreneurship/business modules
+
 | Project | Category | Objective | Tools | Project Origin |
 | --- | --- | --- |
 | Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
