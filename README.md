@@ -29,7 +29,7 @@ Other projects that include coding, software design, networks, security, and ent
 
 | Project | Category | Objective | Tools | Project Origin |
 | --- | --- | --- | --- | --- |
-| (https://github.com/Lakshita200/SpendWise) | Software Engineering | To develop a personalised expense management application that helps users track their spending, analyse expenditure patterns, and understand how inflation affects their daily expenses, enabling them to make informed financial decisions and improve their budgeting habits. | React, Python, Git, HTML, CSS, JavaScipt, FastAPI | Academic |
+| [SC2006 Spendwise](https://github.com/Lakshita200/SpendWise) | Software Engineering | To develop a personalised expense management application that helps users track their spending, analyse expenditure patterns, and understand how inflation affects their daily expenses, enabling them to make informed financial decisions and improve their budgeting habits. | React, Python, Git, HTML, CSS, JavaScipt, FastAPI | Academic |
 | [KidCareMatch SG](https://github.com/Lakshita200/KidscarematchSG) | Software Engineering | To provide a reliable and user-friendly platform that connects parents in Singapore with suitable and trusted childcare providers, making childcare searching and matching easier, faster, and more convenient. | React.js, Vite, PythonFastAPI, MySQL, Firebase, OneMap API, Singapore ECDA open datasets, CSS and Lucide React | Academic |
 
 _______________________________________________________________________________________________________________________________________________________________________________________________________________________________
